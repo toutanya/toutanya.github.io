@@ -10,7 +10,12 @@
 
 [立即访问](https://www.91mrdscn.cloud) · [核心模块](#-核心功能) · [运营理念](#-平台核心理念) · [问题反馈](../../issues)
 
-</div>
+
+## 🌐 访问与支持
+
+- **官方平台**：[https://www.91mrdscn.cloud](https://www.91mrdscn.cloud)
+- **问题反馈**：如遇到访问异常或规则建议，欢迎在 [GitHub Issues](../../issues) 中留言
+- ⭐ 如果这个平台对你的日常创作有所启发，欢迎点亮右上角 **Star** 支持！
 
 ---
 
@@ -37,9 +42,3 @@
 
 > 💡 *提示：可将网站首页截图保存至 `assets/preview.png` 并取消下方注释以展示效果*
 > `<!-- ![91每日大赛首页预览](./assets/preview.png) -->`
-
-## 🌐 访问与支持
-
-- **官方平台**：[https://www.91mrdscn.cloud](https://www.91mrdscn.cloud)
-- **问题反馈**：如遇到访问异常或规则建议，欢迎在 [GitHub Issues](../../issues) 中留言
-- ⭐ 如果这个平台对你的日常创作有所启发，欢迎点亮右上角 **Star** 支持！
